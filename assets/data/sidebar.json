@@ -1,0 +1,17 @@
+{
+    "理念类": {
+        "门训理念": "pages/notion/discipleshipConcept.html",
+        "门训阶段/路径": "pages/notion/discipleshipStage.html"
+    },
+    "资源库": {
+        "教学方法库 + 案例": "pages/resources/teaching.html",
+        "书籍库": "pages/resources/books.html",
+        "活动库": "pages/resources/activities.html",
+        "工具": "pages/resources/tools.html"
+    },
+    "具体实操": {
+        "门训对象评估": "pages/practice/evaluation.html",
+        "辅导实操方法": "pages/practice/mentoring.html",
+        "急救包 Q&A": "pages/practice/faq.html"
+    }
+}
